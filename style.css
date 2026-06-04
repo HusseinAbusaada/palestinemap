@@ -1,0 +1,14 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+html, body, #map {
+    height: 100%;
+    width: 100vw;
+}
+
+img{
+    background-color: rgba(235, 232, 232, 0.517);
+    padding: 15px;
+    border-radius: 15px;
+}
